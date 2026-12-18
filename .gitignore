@@ -1,0 +1,53 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+.aws/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary and log files
+*.log
+logs/
+
+# Large generated Python dependencies
+lambda-layer/python/
+lambda-layer-backup/
+lambda-layer-pyarro*/
+
+# Generated outputs
+output/
+
+
+# PyArrow backup and generated Lambda packages
+pyarrow-backup/
+lambda-layer-pyarrow-only/
+lambda-layer-pandas/
+*.zip
+
+# Temporary test datasets
+data/*_test.csv
+data/idempotency_test.csv
+data/invalid_transactions.csv
